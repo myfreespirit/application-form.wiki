@@ -50,5 +50,5 @@ Consider now that out of these 20M EXRN you decide to sell / transfer 5M EXRN. Y
 
 Even if you sell all 20M EXRN and afterwards buy 100M from exchange, then we will still consider the 15M EXRN from exchange as CONTRIBUTING amount and 85M EXRN as NORMAL amount since you still helped the team with the contribution initially by purchasing these 15M EXRN.
 
-**_Rule 7_**  
+**_Rule #7_**  
 Lets say that you are a CONTRIBUTING holder with 1M EXRN from the team and 14M EXRN from the exchange. You submit the form for a total amount of 15M EXRN. But then you decide to sell 4M EXRN and forget to resubmit the form by the closing date. Normally as a NORMAL holder you would be disqualified, but since you are still holding the 1M CONTRIBUTING EXRN, your holding amounts will be updated on the snapshot date and you will receive EXRT reward for your actual holding amounts (1M CONTRIBUTING EXRN and 10M NORMAL EXRN).

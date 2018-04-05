@@ -30,7 +30,7 @@
 Imagine that you've correctly signed up for a particular distribution round as NORMAL or CONTRIBUTING holder. After the distribution is over and you have received your share of EXRT, another application will be presented. If you do not sign up for that application before its closing date then you will not receive EXRT share for that round.
 
 **_Rule #2_**  
-Your holding amounts will be queried from Etherscan. For your **first** sign up on every application you will be allowed to enter your holding amounts manually. Every time you check the application form you will be shown your actual holding amounts that you may wish to resubmit.
+Your holding amounts will be queried from Etherscan. For your **first** sign up on every application you will be allowed to enter your holding amounts manually. Every time you check the application form you will be shown your actual holding amounts that you may resubmit.
 
 **_Rule #3_**  
 Since only your last submission is taken into account, you always need to provide your total (actual) holding amounts each time you purchase more or transfer tokens. Because after your first submission you are not allowed to enter the amount manually you will need to contact @EXRNToken on telegram in case the displayed information on the form is incorrect.

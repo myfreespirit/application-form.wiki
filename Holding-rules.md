@@ -1,7 +1,7 @@
 ### **HOLDER types**
 
 * The NORMAL holders
-  * purchased EXRN on an exchange or / and
+  * purchased EXRN on an exchange
   * received EXRN in October 2017 as part of the airdrop
   * received rewards from contest entries or for significant community help
   * need to have at least 10M EXRN in personal wallet to be eligible for EXRT rewards.

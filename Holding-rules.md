@@ -3,13 +3,11 @@
 * The NORMAL holders
   * purchased EXRN on an exchange or / and
   * received EXRN in October 2017 as part of the airdrop
+  * received rewards from contest entries or for significant community help
   * need to have at least 10M EXRN in personal wallet to be eligible for EXRT rewards.
 * The CONTRIBUTING holders
   * purchased EXRN directly from the team
   * need to have purchased at least 0.05 worth of ETH to be eligible for EXRT rewards (10x).
-  * ? contest rewards ?
-  * ? admins ?
-  * ? other ?
 
 ***
 

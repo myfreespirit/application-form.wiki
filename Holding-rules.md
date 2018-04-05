@@ -27,7 +27,7 @@
 ### Examples / Scenarios
 
 **_Rule #1_**  
-In case you've correctly signed up for a particular distribution round as NORMAL or CONTRIBUTING holder. After the distribution is over and you have received your share of EXRT, another application will be presented. If you do not sign up for that application before its closing date, you will not receive another EXRT share.
+Imagine that you've correctly signed up for a particular distribution round as NORMAL or CONTRIBUTING holder. After the distribution is over and you have received your share of EXRT, another application will be presented. If you do not sign up for that application before its closing date, you will not receive another EXRT share.
 
 **_Rule #2_**  
 Your holding amounts will be queried from Etherscan. For your **first** sign up on every application you will be allowed to enter your holding amounts manually. Every time you check the application form you will be shown your actual holding amounts that you may wish to resubmit.
